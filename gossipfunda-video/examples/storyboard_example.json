@@ -1,0 +1,17 @@
+{
+  "title": "Why cats knock things off tables",
+  "slug": "cats-tables",
+  "format": "16:9",
+  "style": "gossipfunda",
+  "brand": "made with Gossipfunda Video Skill",
+  "scenes": [
+    {"say": "Your cat just pushed your phone off the table. On purpose. Here's why.",
+     "headline": "Why do cats knock things over?", "visual": {"type": "title", "text": "?!"}},
+    {"say": "First, it's hunting practice. Paws test if a thing is alive. Second, it's attention. You jump, the cat wins. Third, it's pure fun.",
+     "headline": "3 real reasons", "visual": {"type": "steps", "items": ["Hunting practice", "Attention: you jump, cat wins", "Pure fun"]}},
+    {"say": "Cats sleep about fifteen hours a day, so when they're awake, they want action.",
+     "headline": "Awake = action time", "visual": {"type": "number", "value": 15, "suffix": " hrs", "label": "cat sleep per day"}},
+    {"say": "So don't yell. Give them a toy to push instead. Your phone will thank you.",
+     "headline": "The fix", "visual": {"type": "compare", "labels": ["Don't", "Do"], "items": ["Yell at the cat", "Give a toy to push"]}}
+  ]
+}
