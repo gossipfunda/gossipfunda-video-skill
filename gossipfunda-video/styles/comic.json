@@ -1,0 +1,1 @@
+{"name": "comic", "bg": ["#FFE45C", "#FF9F1C"], "ink": "#111111", "accent": "#E63946", "accent2": "#1D6FE0", "card": "#FFFFFF", "card_line": "#111111", "line_width": 9, "corner": 6, "font_head": "black", "font_body": "black", "caption_fill": "#FFFFFF", "caption_stroke": "#111111", "caption_hi": "#FFE45C", "grain": 0, "music": "bouncy"}
