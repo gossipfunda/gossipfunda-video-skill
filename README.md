@@ -8,7 +8,7 @@ Works as a skill for **Claude** (Claude Code / the Code tab in the Claude deskto
 - 4 styles: `gossipfunda`, `whiteboard`, `storybook`, `comic`, and you can mix two into **your own** style
 - 16:9 for YouTube, 9:16 for Shorts, Reels and TikTok
 
-Full guide with pictures: https://gossipfunda.com
+Full guide with pictures: https://gossipfunda.com/claude-explainer-video/#gossipfunda-video-skill
 
 ## Start in 1 minute
 1. Open the Claude desktop app, click the **Code** tab, and open an empty folder.
@@ -38,4 +38,4 @@ Pick two styles you love and say: **"Mix comic and storybook with my colors and 
 ## A note on money
 YouTube does not pay for mass-produced copies of one template. Use the skill for the look, and bring new ideas every time.
 
-Made with love by [Gossipfunda](https://gossipfunda.com) · YouTube [@gossipfunda](https://www.youtube.com/@gossipfunda) · MIT licence
+Made with love by [Gossipfunda](https://gossipfunda.com) · YouTube [@gossipfunda](https://www.youtube.com/@gossipfunda) · MIT license
